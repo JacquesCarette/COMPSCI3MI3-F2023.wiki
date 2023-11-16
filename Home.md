@@ -30,6 +30,7 @@ On top of the various files, there is some extra material available:
 - Nov. 14 mechanized help again: Agda instead of Prolog, Nov4.agda
 - Nov. 16 more extensions: pairs, tuples, records, pattern matching, list type, Lecture/features.agda
 - Nov. 17 featherweight Java
+
 The following is a rough prediction of the future and is subject to change; all the material is from TAPL (except for Agda)
 - Nov. 21 featherweight Java
 - Nov. 23 inductive types
