@@ -24,16 +24,15 @@ On top of the various files, there is some extra material available:
 - Oct. 31 more types. slides Lecture/types2.pdf slides 1-11
 - Nov. 2 more types, slides Lecture/types2.pdf slides 12-18, Lecture/types3.pdf slides 1-5
 - Nov. 3 type system in Prolog, Lecture/typing.pl
-
-The following is a rough prediction of the future and is subject to change; all the material is from TAPL (except for Agda)
 - Nov. 7 intro to statements, Unit type, sequencing, new vs derived, ascription, let bindings, Lecture/types3.pdf slides 6-15
-- Nov. 9 references, memory / store semantics
-- Nov. 10 types for references and memory / store
-- Nov. 14 more extensions: pairs, tuples, records
-- Nov. 16 pattern matching, list type
-- Nov. 17 mechanized help again: Agda instead of Prolog
-- Nov. 21-23 featherweight Java
-- Nov. 24 inductive types
-- Nov. 28-20 polymorphism
-- two slack lectures to give room for things to slip or more topics to be added
+- Nov. 9 references, memory / store semantics. Lecture/types4.pdf
+- Nov. 10 types for references and memory / store, start on pairs
+- Nov. 14 mechanized help again: Agda instead of Prolog, Nov4.agda
+- Nov. 16 more extensions: pairs, tuples, records, pattern matching, list type, Lecture/features.agda
+- Nov. 17 featherweight Java
+The following is a rough prediction of the future and is subject to change; all the material is from TAPL (except for Agda)
+- Nov. 21 featherweight Java
+- Nov. 23 inductive types
+- Nov. 24 polymorphism
+- three slack lectures to give room for things to slip or more topics to be added
 - Dec. 5 review for final exam
