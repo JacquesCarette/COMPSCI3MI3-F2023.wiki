@@ -32,7 +32,7 @@ On top of the various files, there is some extra material available:
 - Nov. 17 subtyping (on the way to FJ). I will borrow [these slides](https://xiongyingfei.github.io/DPPL/2021/zhao_ch15-p1.pdf) for that purpose. I started on FJ (see below) too.
 
 The following is a rough prediction of the future and is subject to change; all the material is from TAPL (except for Agda)
-- Nov. 21 featherweight Java. I will borrow [these slides](https://xiongyingfei.github.io/DPPL/2021/hu_ch18.pdf) for that topic. But first, I will revisit subtyping, in particular go over [A better explanation of the Liskov Substitution Principle](https://www.hillelwayne.com/post/lsp/) which helps.
+- Nov. 21 featherweight Java. I will borrow [these slides](https://xiongyingfei.github.io/DPPL/2021/hu_ch18.pdf) for that topic. But first, I will revisit subtyping, in particular go over [A better explanation of the Liskov Substitution Principle](https://www.hillelwayne.com/post/lsp/) which helps and do an example on the board to also try to make it simpler to understand.
 - Nov. 23 inductive types
 - Nov. 24 polymorphism
 - three slack lectures to give room for things to slip or more topics to be added
