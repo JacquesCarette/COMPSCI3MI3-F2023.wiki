@@ -33,7 +33,8 @@ On top of the various files, there is some extra material available:
 
 The following is a rough prediction of the future and is subject to change; all the material is from TAPL (except for Agda)
 - Nov. 21 featherweight Java. I will borrow [these slides](https://xiongyingfei.github.io/DPPL/2021/hu_ch18.pdf) for that topic. But first, I will revisit subtyping, in particular go over [A better explanation of the Liskov Substitution Principle](https://www.hillelwayne.com/post/lsp/) which helps and do an example on the board to also try to make it simpler to understand.
-- Nov. 23 inductive types
-- Nov. 24 polymorphism
-- three slack lectures to give room for things to slip or more topics to be added
+- Nov. 23 sum types, polymorphism and type reconstruction (inference). Lecture/types5.pdf and [these slides](http://lampwww.epfl.ch/teaching/archive/type_systems/2004/slides/8.pdf)
+- Nov. 24 reconstruction continued
+- Nov. 28 recursive / inductive types
+- two slack lectures to give room for things to slip or more topics to be added
 - Dec. 5 review for final exam
