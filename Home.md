@@ -35,6 +35,7 @@ On top of the various files, there is some extra material available:
 - Nov. 24 reconstruction continued
 
 The following is a rough prediction of the future and is subject to change; all the material is from TAPL
-- Nov. 28 "finish" one exercise on unification, sum types (Lecture/types5.pdf) and recursive / inductive types
-- two slack lectures to give room for things to slip or more topics to be added
+- Nov. 28 "finish" one exercise on unification, sum types (Lecture/types5.pdf) and [recursive types](https://git.cs.lth.se/sde/type-systems-course/-/blob/master/slides/S13.pdf)
+- Nov. 30th Q&A
+- Dec. 1 no class, we've covered everything
 - Dec. 5 review for final exam
